@@ -8,6 +8,28 @@ estado: verificado
 
 # Registro de cambios
 
+## 0.4 (2026-12-02)
+
+Incorpora la revisión del **Consejo Asesor de Ciencia Abierta de la UNC**: los comentarios al borrador 0.3 hechos entre el 23 y el 30 de noviembre de 2026. Los comentarios sobre el artículo 43 del Reglamento de la SECyT, que se hicieron en el mismo documento, no son parte de esta guía.
+
+- **Alcance:** la guía pasa a ser para **toda la UNC**, a propuesta del Consejo. Se generalizaron los contactos, el criterio sobre adscripciones y la sección de trámites, que estaban escritos para la FFyH.
+- **Licencia:** se mantiene CC BY-SA 4.0.
+
+- **Redacción:** nueva sección «Cómo usar esta guía» en el inicio y ajustes de redacción en Qué es SIGEVA, Roles, Antes de empezar y ¿Dónde cargo cada cosa?
+- **Comprobado en el sistema por integrantes del equipo** (no en la verificación del 8/11/2026):
+    - la carga manual de una revista que no aparece en la búsqueda (deja de estar pendiente);
+    - las cuentas pueden mostrar roles distintos, como Administrador de Proyectos o Colaborador de Memoria;
+    - en el formulario de tesis, la institución no se completó sola;
+    - la búsqueda de instituciones no reconoce bien los acentos ni la eñe;
+    - todos los formularios de producción artística se pueden abrir (falta describir sus campos).
+- **Revisado en las capturas propias del 8/11/2026:** SIGEVA-UNC muestra el nombre de la persona usuaria arriba a la derecha, junto al logo (sugerencia nueva en Autores).
+- **DECIDIR resueltos (2):** extensión con financiamiento (pasa a Sugerencia) y publicaciones sin ISSN ni ISBN (pasa a advertencia; se quita la consulta a soporte como tercer paso). Se cerraron con el acuerdo expreso de una integrante del Consejo, criterio aceptado por ahora.
+- **DECIDIR nuevos (4):** preprints, ponencias publicadas en la web o en video, ciencia ciudadana y constancia de la carrera docente (antes, pendiente de verificar).
+- **DECIDIR con criterio propuesto:** tamaño máximo de archivos, palabras clave en mayúscula (pauta del RDU), texto pegado (preguntas frecuentes del CONICET), líneas de investigación en la experticia, avance de una carrera en curso, diplomaturas y Post print o Versión final. Quedan 19 recuadros DECIDIR.
+- **Acceso abierto:** recuadro sobre la Ley 26.899 y la consulta a la biblioteca de cada facultad (Nodo OCA); Nodo OCA, Preprint y RDU en el glosario.
+- **Fuentes nuevas:** *Guía de carga básica del RDU* (OCA-UNC, 2025), preguntas frecuentes de una convocatoria del CONICET (2018), Open Policy Finder y Ley 26.899. El instructivo «de la UNR» citado en la revisión resultó ser una copia de la guía del CONICET v4, que ya era fuente del manual.
+- **Verificado contra el sistema por el proyecto:** nada nuevo en esta versión.
+
 ## 0.3 (2026-11-08)
 
 Verificación contra el sistema real. Se recorrió <https://sigeva.unc.edu.ar> con una sesión iniciada, en **solo lectura**: no se guardó, modificó, borró, compartió, importó ni postuló nada. Las capturas son propias y no muestran datos personales.

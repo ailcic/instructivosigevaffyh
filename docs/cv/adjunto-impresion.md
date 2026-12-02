@@ -5,6 +5,7 @@ fuente:
   - "Guía Banco de Datos de Actividades CyT v4, CONICET (2017), Imprimir el CV"
   - "FAUD-UNC (2025), introducción"
   - "Taller sobre SIGEVA, UNC, 2026-08-06 (diap. 21 y grabación) y 2026-08-13 (grabación y demostración)"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -16,7 +17,7 @@ Son dos funciones distintas: **subir** un CV en archivo como complemento y **des
 
 ## CV adjunto
 
-Además de los datos estructurados, podés subir un **CV académico en archivo**. En la Principal es el ítem **Curriculum vitae**, dentro de Otros antecedentes, y su columna **Estado** indica si ya subiste uno.
+Además de los datos estructurados, podés subir un **CV académico en archivo**. En la pantalla Principal es el ítem **Curriculum vitae**, dentro de Otros antecedentes, y su columna **Estado** indica si ya subiste uno.
 
 Al entrar se abre la pantalla **Adjuntar archivos**. La tabla muestra el tipo de archivo (Curriculum vitae), el archivo adjunto, la fecha de alta y un botón **Limpiar**. Arriba a la derecha está **Importar** y abajo, **Salir**.
 

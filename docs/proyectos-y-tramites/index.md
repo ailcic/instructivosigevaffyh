@@ -93,12 +93,12 @@ Si no tenés el código, pedíselo a quien es titular del trámite.
 !!! note "Pendiente de verificar"
     Qué pasa después de **Aceptar** y qué datos mínimos exige el sistema. Según el manual de la UBA, como mínimo hay que tener cargados datos personales, lugar de trabajo, formación académica y el CV adjunto. No se probó porque incorporarse a un trámite tiene efectos.
 
-## Trámites de la FFyH por SIGEVA
+## Qué trámites se hacen por SIGEVA en cada unidad académica
 
-La FFyH ya usó SIGEVA-UNC para **concursos docentes** y para **informes de avance de doctorado**. Al 8/11/2026 no tenía convocatorias abiertas en **Convocatorias vigentes**.
+Cada unidad académica decide qué trámites canaliza por SIGEVA-UNC. En **Convocatorias vigentes** aparecen las abiertas por distintas unidades: evaluaciones docentes, informes y concursos. La Facultad de Filosofía y Humanidades, por ejemplo, ya usó SIGEVA-UNC para concursos docentes y para informes de avance de doctorado.
 
 !!! note "Pendiente de relevar"
-    Lista a completar con la SeICyT: convocatorias de becas y proyectos, informes y concursos que la Facultad tramita hoy por SIGEVA-UNC, con el rol y los pasos de cada uno.
+    Qué convocatorias de becas y proyectos, informes y concursos tramitan hoy por SIGEVA-UNC la Secretaría de Ciencia y Tecnología de la UNC y cada unidad académica, con el rol y los pasos de cada uno.
 
 ## Fuentes de lo no verificado
 

@@ -5,6 +5,7 @@ fuente:
   - "FAUD-UNC (2025), Instructivo de carga, introducción"
   - "Taller sobre SIGEVA, UNC, 2026-08-06 (diap. 2 y grabación) y 2026-08-13 (diap. 13 y grabación)"
   - "FCM-UNC (2022), Instructivo para generar Ficha Docente"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -21,7 +22,10 @@ SIGEVA (**Sistema Integral de Gestión y Evaluación**) es una aplicación web d
 En la UNC, SIGEVA cumple dos funciones, que corresponden a dos roles (ver [Roles](roles.md)):
 
 - **Banco de datos.** Es tu currículum académico estructurado: datos personales, formación, cargos, antecedentes, producciones y otros antecedentes. Lo podés actualizar en cualquier momento del año, haya o no convocatorias abiertas.
-- **Gestión de trámites.** Por SIGEVA se canalizan convocatorias de la universidad, como concursos docentes, evaluaciones docentes, informes (por ejemplo, de becas o de actividad docente) y convocatorias de becas y proyectos. Cuando te presentás, el sistema toma los datos de tu banco de datos.
+- **Gestión de trámites.** Por SIGEVA se canalizan convocatorias de la universidad, como concursos docentes, evaluaciones docentes, informes (por ejemplo, de becas o de actividad docente) y convocatorias de becas y proyectos. Al momento de realizar una presentación, el sistema recupera la información que cargaste previamente en tu banco de datos.
+
+!!! tip "Sugerencia"
+    Antes de cargar tus antecedentes, reuní la documentación que los respalda, en papel o en digital. Si vas a importar datos de otro sistema (por ejemplo, SIGEVA-CONICET), tené a mano tu usuario y tu contraseña de ese sistema. Más detalle en [Antes de empezar a cargar](antes-de-empezar.md).
 
 ## SIGEVA-UNC no es SIGEVA-CONICET
 
@@ -45,6 +49,7 @@ Desde SIGEVA-UNC, el único sistema con el que se pueden compartir datos es **SI
 - Cada antecedente que cargás hoy se reutiliza en presentaciones futuras sin volver a escribirlo.
 - Las convocatorias toman la trayectoria directamente del banco, tal como está en el momento en que te presentás (ver [Proyectos y trámites](../proyectos-y-tramites/index.md)).
 - La universidad usa esta información para sus propias evaluaciones institucionales.
+- Algunas evaluaciones toman directamente lo que tenés cargado. Por ejemplo, las evaluaciones intermedias obligatorias de los proyectos Consolidar de la SeCyT-UNC consideran las publicaciones, presentaciones y antecedentes cargados en el sistema.
 
 !!! tip "Sugerencia"
-    Tratalo como un registro permanente y no como un formulario de convocatoria. Si no podés cargar cada novedad en el momento, anotala y reservá un rato fijo (por ejemplo, una vez por mes) para pasarla al sistema.
+    Mantené tu CV actualizado de manera permanente, en lugar de completarlo únicamente cuando necesitás presentarte a una convocatoria. Si no podés registrar cada novedad en el momento en que se produce, anotala y reservá un momento fijo para incorporarla al sistema (por ejemplo, una vez al mes).

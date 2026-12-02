@@ -8,3 +8,6 @@ investigacion/fuentes-pdf/
 investigacion/*.pdf
 investigacion/*.pptx
 investigacion/File-Taller*.md
+
+# Documentos generados (Word de revisión, etc.): se regeneran con herramientas/
+salidas/

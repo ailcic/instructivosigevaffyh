@@ -7,6 +7,7 @@ fuente:
   - "FCM-UNC (2022), Instructivo para generar Ficha Docente"
   - "Manual del Investigador, UBA (7.ª ed.), 3.3"
   - "Manual del Usuario del Banco de Datos, UNC (2011), Instrucciones para compartir/importar datos"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -39,7 +40,7 @@ flowchart LR
 
 Se hace **una sola vez**.
 
-1. En la Principal del banco de datos, en la barra negra, entrá a **Compartir forms.** (también está al pie de la Principal, como **Compartir formularios**).
+1. En la pantalla Principal del banco de datos, en la barra negra, entrá a **Compartir forms.** (también está al pie de la Principal, como **Compartir formularios**).
 2. En **Institución**, elegí **CONICET**.
 3. Escribí una **contraseña de sincronización** en **Contraseña** y repetila en **Confirmar contraseña**.
 4. Presioná **Compartir**. **Salir** vuelve sin compartir.

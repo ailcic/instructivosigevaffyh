@@ -4,6 +4,7 @@ fuente:
   - "FAUD-UNC (2025), p. 5"
   - "Taller sobre SIGEVA, UNC, 2026-08-06 (diap. 15 y grabación) y 2026-08-13 (grabación)"
   - "Manual del Investigador, UBA (7.ª ed.), 3.10.3"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -47,7 +48,7 @@ En las producciones **literarias** (por ejemplo, Género literario narrativo) se
 - los **datos de publicación**: tipo de publicación (artículo de revista, libro o parte de libro), título, país, ISBN o ISSN, idioma y páginas.
 
 !!! note "Pendiente de verificar"
-    Los campos de los formularios Musical-sonora, Audiovisual, Corporal o teatral, los otros géneros literarios y Otra producción artística. Solo se abrieron Visual y Género literario narrativo.
+    Los campos de los formularios Musical-sonora, Audiovisual, Corporal o teatral, los otros géneros literarios y Otra producción artística. Todos se pueden abrir, pero en la verificación de esta guía solo se relevaron Visual y Género literario narrativo.
 
 ## Qué va y qué no
 

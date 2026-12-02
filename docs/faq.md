@@ -4,6 +4,7 @@ fuente:
   - "Taller sobre SIGEVA, UNC, 2026-08-06 y 2026-08-13 (presentaciones y grabaciones)"
   - "Guía Banco de Datos de Actividades CyT v4, CONICET (2017), Preguntas frecuentes"
   - "FCE-UNC, Barrera y Renny (2024)"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -50,13 +51,19 @@ Las consultas más habituales, con respuestas breves. Cada respuesta remite a la
     Sí, son dos cosas distintas. La participación va en Otros anteced. › Redes, gestión editorial y eventos, y la ponencia publicada en Publicaciones › Trabajos en eventos C-T publicados. Ver [¿Dónde cargo cada cosa?](cv/donde-cargar.md).
 
 ??? question "¿Dónde cargo un trabajo no publicado?"
-    Si se presentó en un evento: Otros anteced. › Trabajos en eventos C-T no publicados. Un artículo enviado y todavía no evaluado no se carga.
+    Si se presentó en un evento: Otros anteced. › Trabajos en eventos C-T no publicados. Un artículo enviado y todavía no evaluado no se carga. Para los *preprints*, ver el recuadro DECIDIR en [Publicaciones](cv/produccion-cientifica.md#preprints).
+
+??? question "Mi ponencia solo está en la web del evento (o en video). ¿Está publicada?"
+    El criterio está planteado para decidir en [Publicaciones](cv/produccion-cientifica.md#que-cuenta-como-ponencia-publicada).
 
 ??? question "El DOI o el ISSN no aparecen en la precarga."
     Presioná **Omitir** y buscá la revista por ISSN o por nombre en el formulario. Ver [Publicaciones](cv/produccion-cientifica.md#articulos-publicados-en-revistas).
 
 ??? question "La revista no tiene ISSN o el libro no tiene ISBN."
-    Primero verificá que realmente no lo tenga. El criterio está planteado para decidir en [Publicaciones](cv/produccion-cientifica.md#si-la-publicacion-no-tiene-issn-ni-isbn).
+    Primero verificá que realmente no lo tenga. Nunca cargues un número ficticio. Ver [Publicaciones](cv/produccion-cientifica.md#si-la-publicacion-no-tiene-issn-ni-isbn).
+
+??? question "¿Qué versión de mi artículo subo?"
+    El formulario pide elegir **Post print** o **Versión final**. El criterio está planteado para decidir en [Publicaciones](cv/produccion-cientifica.md#texto-completo). Para dudas sobre versiones y embargos, consultá a la biblioteca de tu facultad (Nodo OCA).
 
 ??? question "Mi artículo está aceptado pero no salió."
     Cargalo **en prensa** y, en el campo del texto completo, adjuntá un .zip con la publicación y la constancia de que está en prensa.
@@ -82,7 +89,7 @@ Las consultas más habituales, con respuestas breves. Cada respuesta remite a la
     Un solo registro: la fecha de inicio de la primera designación y la de fin vacía mientras siga. Si cambiás de cargo (por ejemplo, de ayudante a jefe de trabajos prácticos), se carga un registro nuevo.
 
 ??? question "Mi cargo no aparece en la lista."
-    La lista depende de la institución elegida. Por ejemplo, para la FFyH no figura «Profesor asistente». Ver [Cargos](cv/cargos.md).
+    La lista depende de la institución elegida. Por ejemplo, para la UNC no figura «Profesor asistente». Ver [Cargos](cv/cargos.md).
 
 ??? question "¿Dónde cargo las ayudantías y las adscripciones?"
     El criterio está planteado para decidir en [Cargos](cv/cargos.md#ayudantias-y-adscripciones).

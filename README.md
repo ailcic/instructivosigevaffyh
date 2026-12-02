@@ -1,12 +1,12 @@
 # SIGEVA-UNC: guía para investigadores
 
-Manual de uso de [SIGEVA-UNC](https://sigeva.unc.edu.ar) para docentes-investigadores y becarios de la Universidad Nacional de Córdoba. Lo elabora la Secretaría de Investigación, Ciencia y Técnica (SeICyT) de la Facultad de Filosofía y Humanidades.
+Manual de uso de [SIGEVA-UNC](https://sigeva.unc.edu.ar) para docentes-investigadores y becarios de todas las unidades académicas de la Universidad Nacional de Córdoba. Lo elabora la Secretaría de Investigación, Ciencia y Técnica (SeICyT) de la Facultad de Filosofía y Humanidades; el alcance para toda la UNC es una propuesta del Consejo Asesor de Ciencia Abierta de la UNC.
 
 **Sitio publicado:** <https://ailcic.github.io/instructivosigevaffyh/>
 
 ## Estado
 
-Versión 0.3, verificada contra el sistema real el 8 de noviembre de 2026 (en solo lectura). Lo que no se pudo comprobar está marcado como pendiente en cada página. Detalle en [`docs/cambios.md`](docs/cambios.md).
+Versión 0.4: verificada contra el sistema real el 8 de noviembre de 2026 (en solo lectura), con la revisión del Consejo Asesor de Ciencia Abierta de la UNC (noviembre de 2026). Lo que no se pudo comprobar está marcado como pendiente en cada página. Detalle en [`docs/cambios.md`](docs/cambios.md).
 
 Las ambigüedades que el sistema no resuelve están marcadas con recuadros **DECIDIR**, para revisión del Consejo Asesor de Ciencia Abierta de la UNC:
 
@@ -30,6 +30,16 @@ python3 -m venv .venv
 ```
 
 Y abrí <http://127.0.0.1:8000>.
+
+## Documento de Word para revisión
+
+Para las rondas de revisión colaborativa (por ejemplo, con el Consejo Asesor de Ciencia Abierta), el manual se exporta a un único documento de Word, con control de cambios activado, una tabla de recuadros DECIDIR y el registro de la última revisión (`investigacion/revision-consejo-*.md`):
+
+```sh
+python3 herramientas/word/exportar_word.py
+```
+
+Queda en `salidas/` (fuera de git). Requiere pandoc 3 y `python-docx`. El repositorio sigue siendo la fuente: lo que se acuerde en el Word se pasa a `docs/` y se vuelve a exportar.
 
 ## Publicación
 

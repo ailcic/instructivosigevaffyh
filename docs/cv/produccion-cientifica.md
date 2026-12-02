@@ -7,6 +7,10 @@ fuente:
   - "Manual del Investigador, UBA (7.ª ed.), 3.10.1"
   - "Taller sobre SIGEVA, UNC, 2026-08-06 (diap. 15–17 y grabación) y 2026-08-13 (diap. 3–4, grabación y demostración)"
   - "Guía Banco de Datos de Actividades CyT v4, CONICET (2017), Precarga por DOI/ISSN"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
+  - "OCA-UNC, García y Spertino, Guía de carga básica del RDU (versión 2025-07), elemento Versión (dc.type)"
+  - "Open Policy Finder (Jisc), glosario: Accepted version (consultado 2026-12-02)"
+  - "Ley 26.899, art. 5"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -59,18 +63,22 @@ Casi todos los ítems comparten estos bloques:
 
 - Si la publicación **está publicada**, adjuntá el **PDF**.
 - Si está **en prensa**, el formulario pide un archivo **.zip** que contenga el texto y la **documentación probatoria** de que está en prensa (por ejemplo, la constancia de aceptación de la revista o la editorial). El .zip va en el mismo campo de texto completo, y el formulario tiene un enlace que explica cómo armarlo.
-- Un trabajo **enviado pero todavía no evaluado** no se carga.
+- Un trabajo **enviado pero todavía no evaluado** no se carga. Para los *preprints*, ver [más abajo](#preprints).
 
 En **artículos**, además, hay que elegir el **tipo de archivo**: **Post print** o **Versión final**.
 
 !!! danger "DECIDIR: ¿Post print o Versión final?"
     - **Qué muestra el sistema.** En el formulario de artículo, el campo obligatorio «Tipo de archivo» ofrece solo **Post print** y **Versión final**, sin explicar la diferencia.
-    - **Qué dice cada fuente.** El instructivo de la FCE (Barrera y Renny, 2024) indica **Post print** para lo publicado y **Versión final** (la aceptada) para lo que está en prensa. Las pautas de la Biblioteca de la FCE piden subir la versión final y reservar la posprint para cuando hay acuerdos con terceros. La Biblioteca de Odontología pide la posprint aceptada.
-    - **Qué hay que decidir.** Qué recomienda este manual, idealmente junto con el Repositorio Digital Universitario de la UNC, ya que el texto completo puede terminar ahí.
+    - **Qué significa cada versión.** El **postprint** (también llamado versión aceptada o manuscrito aceptado del autor) es la versión final que preparan los autores: incorpora los cambios de la revisión por pares y fue aceptada para publicación, pero no tiene la diagramación de la revista. La **versión editorial** es la que publica la revista, ya diagramada y corregida. El formulario no aclara a cuál de ellas corresponde «Versión final».
+    - **Qué dice cada fuente.** El instructivo de la FCE (Barrera y Renny, 2024) indica **Post print** para lo publicado y **Versión final** (la aceptada) para lo que está en prensa. Las pautas de la Biblioteca de la FCE piden subir la versión final y reservar la posprint para cuando hay acuerdos con terceros. La Biblioteca de Odontología pide la posprint aceptada. La guía de carga del RDU (OCA-UNC, 2025) recuerda que el Sistema Nacional de Repositorios Digitales exige, para artículos y libros, **como mínimo la versión aceptada**, y que la versión editorial solo se incluye si la editorial lo permite.
+    - **Criterio propuesto por la revisión del Consejo, a confirmar.** Elegir **Post print** y adjuntar esa versión: cuando la revista no es de acceso abierto, suele ser la única que se puede depositar legalmente, y es la que permite cumplir la Ley 26.899. Al pasar los datos al RDU, el Nodo OCA de cada biblioteca controla el embargo de la revista: si está vigente, publica solo los datos de la obra.
 
 ### Derecho de exclusión
 
 El texto completo que cargás puede pasar al repositorio institucional (Ley 26.899 de repositorios y Res. MinCyT 753/16). En **Motivos de exclusión (OPT-OUT)** elegí un motivo **solo si corresponde**: **confidencialidad**, **en vías de obtener un derecho de propiedad industrial** o **acuerdos previos con terceros**. Si no corresponde, dejalo sin seleccionar.
+
+!!! info "Acceso abierto"
+    La Ley 26.899 pide que la producción científica financiada con fondos públicos se deposite en el repositorio institucional en un plazo no mayor a **seis meses** desde su publicación. Qué versión de un artículo permite depositar cada revista se puede consultar en [Open Policy Finder](https://openpolicyfinder.jisc.ac.uk/) (antes Sherpa Romeo). Para dudas sobre versiones, embargos, derechos de autor o licencias, consultá a la biblioteca de tu facultad (Nodo OCA).
 
 ## Artículos publicados en revistas
 
@@ -80,17 +88,17 @@ El texto completo que cargás puede pasar al repositorio institucional (Ley 26.8
     - Con el **ISSN**, completa solo los datos de la revista y la editorial.
     - Podés corregir lo que se completó, pero al editarlo se pierde la carga estandarizada.
 3. Si no tenés DOI ni ISSN, o preferís cargar a mano, presioná **Omitir**.
-4. En **Datos básicos**, buscá la revista con **Buscar por ISSN / e-ISSN** o **Buscar por Nombre**. Queda en **Revista seleccionada** (obligatoria). **Limpiar** la borra.
+4. En **Datos básicos**, buscá la revista con **Buscar por ISSN / e-ISSN** o **Buscar por Nombre**. Queda en **Revista seleccionada** (obligatoria). Si elegiste una revista equivocada, **Limpiar** quita la selección para que busques otra. Si la revista no aparece, cargala a mano (ver abajo).
 5. Completá editorial, ciudad, título, idioma, volumen, tomo, número, páginas, fecha de publicación, URL, DOI, **referato** (con o sin) y **estado** (publicado o en prensa).
 6. En **Autores**, cargá a todas las personas en orden. En este formulario podés reordenarlas con las flechas de **Mover** y marcar **tu propio nombre** en la columna **Sel.**
 7. Seguí con resumen, áreas, palabras clave, texto completo (con su **tipo de archivo**) y derecho de exclusión. **Guardar**.
 
 ![Formulario de artículo: autores con las columnas Sel., Orden y Mover, resumen, áreas, palabras clave y texto completo con tipo de archivo](../assets/cv-articulo-autores-texto.png)
 
-!!! note "Pendiente de verificar"
-    Cómo se carga a mano una revista que no aparece en la búsqueda. Según el instructivo de la FCE (2024), al pie de la búsqueda hay un apartado para ingresarla con título e ISSN (formato `1234-5678`). No se abrió la pantalla de búsqueda de revistas.
+Si la revista no aparece en la búsqueda, al pie de la pantalla de búsqueda hay un apartado para ingresarla a mano con su **título** y su **ISSN** (formato `1234-5678`). Queda en **Revista seleccionada**, como si la hubieras encontrado. Lo cargado a mano no queda guardado para la próxima (ver [Instituciones](campos-comunes.md#si-no-aparece)).
 
 !!! tip "Sugerencia"
+    - Para completar los datos editoriales de la revista y conocer su política de acceso abierto, podés consultar [Open Policy Finder](https://openpolicyfinder.jisc.ac.uk/).
     - Si la revista tiene el ISSN **en trámite**, omití la precarga y buscala o cargala por nombre.
     - Si el sistema rechaza un ISSN que copiaste bien, revisá el formato: la cantidad de caracteres y el guion.
 
@@ -126,12 +134,22 @@ Son las ponencias que pasaron por un proceso de publicación: actas, libros o n�
 
 Las ponencias **no publicadas** van en [Otros antecedentes](otros.md). Tu participación en el evento (asistente, expositor/a, moderador/a) se carga aparte, en Otros antecedentes › Participación u organización de eventos. No es un duplicado: son dos cosas distintas.
 
+Si lo que se publicó fue solo el **resumen** de la ponencia (por ejemplo, en un libro de resúmenes), se carga acá, con el tipo de trabajo **Resumen**.
+
+### ¿Qué cuenta como ponencia publicada?
+
+!!! danger "DECIDIR: ponencias publicadas en la web o en video"
+    - **Qué muestra el sistema.** El formulario pide un **tipo de publicación** que solo puede ser **libro** o **revista**, con su título, editorial, país y ciudad. No contempla otras formas de publicación.
+    - **Qué se observa.** Muchos eventos ya no editan actas en libro ni en revista. Publican los trabajos completos en su sitio web o, sobre todo desde la pandemia, difunden las ponencias grabadas en video (por ejemplo, en YouTube). Quien carga no sabe si eso cuenta como publicado.
+    - **Qué se propone.** La revisión del Consejo Asesor de Ciencia Abierta (noviembre de 2026) propone considerarlas **publicadas** y cargarlas en Trabajos en eventos C-T publicados, y que quienes evalúan lo tengan en cuenta.
+    - **Qué hay que decidir.** Si se adopta ese criterio y qué se completa en tipo de publicación, título y editorial cuando no hay libro ni revista. También dónde van las **diapositivas** de una ponencia o un **resumen extendido** que pide el evento y que no se publica. Una opción es adjuntarlos como texto completo en [Trabajos en eventos C-T no publicados](otros.md#trabajos-en-eventos-c-t-no-publicados).
+
 ## Tesis
 
 Tu tesis de grado o de posgrado. Obligatorios: título de la tesis, **nivel educativo** (grado, especialización, maestría, doctorado o posdoctorado), título obtenido, fecha de defensa o aprobación, idioma y texto completo. Además hay bloques para la **institución**, el **director de tesis** y el **co-director**, y opcionales para soporte, URL (por ejemplo, la del Repositorio Digital Universitario), áreas y palabras clave.
 
 !!! note "Pendiente de verificar"
-    Según el instructivo de la FCE (2024), si la formación está cargada, la institución puede completarse sola, y el director se busca por apellido y se elige de un listado, que completa el nombre y el CUIL. No se comprobó en el sistema.
+    Según el instructivo de la FCE (2024), si la formación está cargada, la institución puede completarse sola, y el director se busca por apellido y se elige de un listado, que completa el nombre y el CUIL. En una prueba del equipo (noviembre de 2026), la institución **no** se completó sola: hasta aclararlo, cargala a mano. La búsqueda del director no se comprobó.
 
 ## Demás producciones C-T publicadas
 
@@ -163,12 +181,21 @@ Son informes producidos para una **institución externa**, en el marco de un con
 
 **No** van acá los informes finales de tus becas o proyectos, ni los de adscripciones o becas de extensión: se dan por supuestos en esas actividades.
 
+## Preprints
+
+Un *preprint* (prepublicación) es la versión de un manuscrito que los autores comparten públicamente, por ejemplo en un repositorio, **antes** de la revisión por pares y de su publicación formal en una revista.
+
+!!! danger "DECIDIR: ¿se cargan los preprints?"
+    - **Qué muestra el sistema.** El formulario de artículo solo admite el estado **Publicado** o **En prensa**. Ningún tipo de **Demás producciones C-T publicadas** menciona los preprints, aunque existe el tipo «otro».
+    - **Qué dice cada fuente.** Este manual indica no cargar un trabajo enviado y todavía no evaluado. La revisión del Consejo Asesor de Ciencia Abierta (noviembre de 2026) señala que el preprint es una práctica reconocida de la ciencia abierta y que, a diferencia de un manuscrito solo enviado, ya es público. Propone que se pueda cargar y que quienes evalúan lo tengan en cuenta.
+    - **Qué hay que decidir.** Si este manual recomienda cargar los preprints y dónde (por ejemplo, en Demás producciones C-T publicadas, tipo «otro», indicando que es un preprint y en qué repositorio está), y qué se hace con ese registro cuando el artículo se publica, para no tenerlo dos veces.
+
 ## Si la publicación no tiene ISSN ni ISBN
 
-!!! danger "DECIDIR: publicaciones sin ISSN ni ISBN"
-    - **Qué muestra el sistema.** El ISBN es obligatorio en **Libros** y en **Partes de libros**. En **Artículos**, la revista se elige de un listado o se carga a mano. En **Demás producciones** no se pide ISSN ni ISBN.
-    - **Qué circula.** La práctica de cargar un número ficticio (todos ceros o todos unos) y aclararlo en el archivo adjunto.
-    - **Criterio propuesto, a confirmar.** No recomendarla: el CV tiene carácter de declaración jurada y el dato sería falso. En su lugar:
-        1. Verificá si la publicación tiene ISSN o ISBN: revistas y editoriales casi siempre los tienen, a veces solo electrónicos.
-        2. Si no tiene, fijate si corresponde **Demás producciones C-T publicadas**, donde no es obligatorio.
-        3. Si el formulario que corresponde lo exige igual, consultá a soporte (`consultas@sigeva.unc.edu.ar`) o a la SeICyT.
+El ISBN es obligatorio en **Libros** y en **Partes de libros**. En **Artículos**, la revista se elige de un listado o se carga a mano. En **Demás producciones** no se pide ISSN ni ISBN.
+
+!!! warning "No inventes un ISSN ni un ISBN"
+    Circula la práctica de cargar un número ficticio (todos ceros o todos unos) y aclararlo en el archivo adjunto. No lo hagas: el CV tiene carácter de declaración jurada y el dato sería falso. En su lugar:
+
+    1. Verificá si la publicación tiene ISSN o ISBN: revistas y editoriales casi siempre los tienen, a veces solo en su versión electrónica.
+    2. Si no tiene, fijate si corresponde **Demás producciones C-T publicadas**, donde no es obligatorio.

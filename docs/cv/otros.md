@@ -5,6 +5,7 @@ fuente:
   - "FCE-UNC, Barrera y Renny (2024), p. 65"
   - "Biblioteca de la Facultad de Odontología, UNC, diap. 4 y 12"
   - "Taller sobre SIGEVA, UNC, 2026-08-06 (grabación) y 2026-08-13 (diap. 4–5, grabación y demostración)"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -31,7 +32,7 @@ Tu participación en congresos, jornadas, simposios, talleres y otros eventos.
 
 ## Trabajos en eventos C-T no publicados
 
-Son las ponencias o trabajos que presentaste en un evento y que **no se publicaron** en actas, libro ni revista. Se cargan con los datos del trabajo y del evento, autores, áreas, palabras clave, resumen y texto completo, como en [Trabajos en eventos C-T publicados](produccion-cientifica.md#trabajos-en-eventos-c-t-publicados) pero sin los datos de publicación.
+Son las ponencias o trabajos que presentaste en un evento y que **no se publicaron** en actas, libro ni revista. Si el trabajo está publicado en la web del evento o en video, ver el recuadro DECIDIR en [Publicaciones](produccion-cientifica.md#que-cuenta-como-ponencia-publicada). Se cargan con los datos del trabajo y del evento, autores, áreas, palabras clave, resumen y texto completo, como en [Trabajos en eventos C-T publicados](produccion-cientifica.md#trabajos-en-eventos-c-t-publicados) pero sin los datos de publicación.
 
 ## Redes, membresías y cooperación
 
