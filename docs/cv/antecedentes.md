@@ -4,6 +4,7 @@ fuente:
   - "Manual del Investigador, UBA (7.ª ed.), 3.11"
   - "FAUD-UNC (2025), p. 4"
   - "Taller sobre SIGEVA, UNC, 2026-08-06 (diap. 12–13 y grabación) y 2026-08-13 (diap. 8–12, grabación y demostración)"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -109,13 +110,20 @@ Para decidir en qué tabla va algo, preguntate **con quién dialogás** y **cuá
     - Una **asesoría propia de tu profesión** (por ejemplo, una columna paga como especialista) es **ejercicio de la profesión** y va en Otras actividades CyT.
     - Para los concursos, en general se considera extensión la actividad **acreditada por la universidad**, la facultad o sus escuelas y departamentos. Las actividades sin acreditación pueden cargarse como **comunicación pública de la ciencia**.
 
-!!! danger "DECIDIR: extensión con financiamiento"
-    - **Qué dice cada fuente.** Una diapositiva del taller sobre SIGEVA del 6/8/2026 dice que en Extensión van solo las actividades **sin financiamiento**.
-    - **Qué muestra el sistema.** El formulario de extensión pide obligatoriamente la **fuente de financiamiento**, con opciones como «Fondos externos», además de «Ninguna». Financiamiento CyT, por su parte, tiene una tabla de **proyectos de extensión, vinculación y transferencia**.
-    - **Criterio propuesto, a confirmar.** Si la actividad tuvo un **subsidio obtenido en una convocatoria**, el subsidio va en Financiamiento CyT. La actividad se carga además en Extensión, indicando esa fuente.
+!!! tip "Sugerencia: extensión con financiamiento"
+    Si la actividad tuvo un **subsidio obtenido en una convocatoria**, el subsidio va en **Financiamiento CyT** (por ejemplo, en proyectos de extensión, vinculación y transferencia). La actividad se carga además en **Extensión**, indicando esa fuente en **Fuente de financiamiento**. No es un duplicado: uno es el apoyo económico y la otra, la actividad.
 
 !!! tip "Sugerencia"
     Si de un proyecto de extensión surgió un producto que no estaba previsto (por ejemplo, una muestra), se puede cargar aparte. Lo que ya describe el proyecto no se repite.
+
+### Ciencia ciudadana
+
+En la ciencia ciudadana, personas que no se dedican a la investigación participan en la producción de conocimiento, por ejemplo recolectando o analizando datos.
+
+!!! danger "DECIDIR: ¿dónde va la ciencia ciudadana?"
+    - **Qué muestra el sistema.** Ninguna tabla de Extensión ni de Otras actividades CyT la menciona.
+    - **Qué se propone.** La revisión del Consejo Asesor de Ciencia Abierta (noviembre de 2026) propone cargarla, por ahora, en **Otras actividades CyT › Otra actividad CyT**, y pedir a la Prosecretaría de Informática de la UNC que gestione ante el CONICET un tipo de actividad propio.
+    - **Qué hay que decidir.** Si se adopta esa ubicación o si, según su finalidad, corresponde **Extensión** (por ejemplo, comunicación pública de la ciencia y la tecnología).
 
 ## Evaluación
 

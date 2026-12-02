@@ -2,6 +2,7 @@
 fuente:
   - "SIGEVA-UNC, sistema real (2026-11-08): términos tal como aparecen en pantalla"
   - "Elaboración propia, sobre las fuentes citadas en cada página"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -63,20 +64,29 @@ ISBN
 ISSN / e-ISSN
 :   Número internacional que identifica una publicación periódica, impresa o electrónica. Tiene ocho caracteres con un guion (`1234-5678`).
 
+Nodo OCA
+:   Biblioteca de una unidad académica que trabaja con la Oficina de Conocimiento Abierto de la UNC en el depósito de la producción en el Repositorio Digital Universitario. Es la referencia para consultas sobre acceso abierto, versiones y embargos.
+
 Post print / Versión final
 :   Tipos de archivo que SIGEVA pide elegir al adjuntar el texto completo de un artículo. Post print suele designar la versión aceptada después de la revisión por pares. Cuál conviene elegir está planteado para decidir en [Publicaciones](cv/produccion-cientifica.md).
 
 Precarga de artículos
 :   Pantalla que aparece al crear un artículo: con el DOI o el ISSN completa parte de los datos. Con **Omitir** se sigue a mano.
 
+Preprint
+:   Versión de un manuscrito que los autores difunden públicamente antes de la revisión por pares. Si se carga y dónde está planteado para decidir en [Publicaciones](cv/produccion-cientifica.md#preprints).
+
 Principal
 :   Pantalla inicial de cada rol. En el banco de datos, resume todas las secciones del CV con su estado o su cantidad de registros.
+
+RDU
+:   Repositorio Digital Universitario de la UNC (<https://rdu.unc.edu.ar>). Puede recibir los datos y el texto completo de las publicaciones cargadas en SIGEVA-UNC.
 
 Referato
 :   Evaluación por pares de un trabajo antes de publicarlo.
 
 Rol
-:   Perfil con el que trabajás en SIGEVA. Toda cuenta tiene tres: banco de datos, presentación/solicitud y colaborador. Según la función, puede haber otros, como miembro de comisión.
+:   Perfil con el que trabajás en SIGEVA. Los que ves dependen de tu cuenta: en general, banco de datos y presentación/solicitud y, según la función, otros, como colaborador, miembro de comisión o administrador de proyectos.
 
 Situación de revista
 :   Condición y jerarquía de un cargo docente (por ejemplo, ayudante interino o adjunto regular). Si cambia, se carga un cargo nuevo.

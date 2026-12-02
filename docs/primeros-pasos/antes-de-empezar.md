@@ -6,6 +6,7 @@ fuente:
   - "FAUD-UNC (2025), nota sobre cierre de sesión, p. 6"
   - "Guía Banco de Datos de Actividades CyT v4, CONICET (2017)"
   - "Elaboración propia (HANDOFF, sección 5)"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -13,13 +14,14 @@ estado: verificado
 
 # Antes de empezar a cargar
 
-Esta página reúne sobre todo recomendaciones de organización. Sirve para que la primera carga te lleve menos tiempo y quede prolija.
+Esta página reúne principalmente recomendaciones para organizar la información. Su objetivo es facilitar la primera carga, reducir el tiempo que lleva completarla y evitar correcciones posteriores.
 
 ## Qué tener a mano
 
-- **Un inventario de tu trayectoria.** Una lista o planilla, en orden cronológico, con cargos, formación, proyectos (con montos y años si tuvieron subsidio), becas, publicaciones, evaluaciones, direcciones y actividades de extensión. Te sirve también el CV que ya uses para tu unidad académica.
+- **Un inventario de tu trayectoria.** Una lista o planilla, en orden cronológico, con cargos, formación, proyectos (con montos y años, si recibieron subsidio), becas, publicaciones, evaluaciones, direcciones y actividades de extensión. También te sirve el CV que ya usás para tu unidad académica.
 - **Una carpeta con los archivos.** El PDF de cada publicación (el sistema pide el **texto completo** de cada una), las constancias de aceptación de lo que está en prensa, las resoluciones de designación y los certificados.
 - **Los datos de cada publicación**: título exacto, autores en orden, revista o editorial, ISSN o ISBN, DOI, volumen, número, páginas, fecha, resumen y palabras clave. Con el DOI, el sistema puede completar buena parte de un artículo (ver [Publicaciones](../cv/produccion-cientifica.md)).
+- **Tus usuarios y contraseñas de otros sistemas** (por ejemplo, SIGEVA-CONICET), si vas a importar datos desde ahí (ver [Sincronizar datos](../sincronizacion/index.md)).
 
 !!! note "Textos largos: ¿desde Word o desde texto plano?"
     No hay acuerdo sobre cómo conviene pegar resúmenes y títulos. Está planteado para decidir en [Campos comunes](../cv/campos-comunes.md).

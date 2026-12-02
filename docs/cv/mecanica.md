@@ -7,6 +7,7 @@ fuente:
   - "FCE-UNC, Barrera y Renny (2024), pp. 8–9"
   - "Taller sobre SIGEVA, UNC, 2026-08-13 (grabación y demostración)"
   - "Guía Banco de Datos de Actividades CyT v4, CONICET (2017), Características generales"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: sistema real
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -91,9 +92,10 @@ Al pie de cada sección, **Salir** te devuelve a la Principal.
 - Cuando termines, presioná **Cerrar sesión**.
 - Cada formulario que admite adjuntos indica su tamaño máximo. Un archivo más grande que el permitido puede cerrar la sesión de forma inesperada.
 
-!!! danger "DECIDIR: ¿cuál es el tamaño máximo de los archivos?"
-    - **Qué muestra el sistema.** Hay dos datos distintos dentro del propio SIGEVA-UNC. El *Instructivo Navegación* (en **Instructivos**) dice que la sesión puede cerrarse si se supera el límite de **20 MB** de archivos enviados. El formulario de **Libro**, en cambio, indica un tamaño máximo de **35 MB** para el texto completo.
-    - **Qué hay que decidir.** Qué límite informa este manual: el de cada formulario, un valor único o el más bajo, como margen de seguridad. Conviene confirmarlo con el soporte de SIGEVA-UNC.
+!!! danger "DECIDIR: ¿qué tamaño máximo de archivo informa esta guía?"
+    - **Qué muestra el sistema.** SIGEVA-UNC da dos cifras distintas. El *Instructivo Navegación* (en **Instructivos**) avisa que la sesión puede cerrarse si se envían más de **20 MB**. Los formularios que admiten adjuntos (por ejemplo, **Libro**, **Proyecto de I+D** o **Comunicación pública**) indican **35 MB** por archivo.
+    - **Por qué importa.** Si la guía informa 35 MB y el límite efectivo es de 20 MB, quien sube un archivo de 30 MB puede perder la sesión y lo que no había guardado.
+    - **Criterio propuesto, a confirmar con el soporte de SIGEVA-UNC.** Informar el máximo que indica cada formulario y recomendar, por las dudas, archivos de **menos de 20 MB**.
 
 !!! tip "Sugerencia"
     - Usá los botones del sistema (**Volver**, **Salir**) y no los de Atrás y Adelante del navegador.

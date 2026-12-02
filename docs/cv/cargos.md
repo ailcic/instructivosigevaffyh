@@ -5,6 +5,7 @@ fuente:
   - "Manual del Usuario del Banco de Datos, UNC (2011), Cargos docentes, Otros cargos, Carrera de investigador"
   - "Taller sobre SIGEVA, UNC, 2026-08-06 (grabación) y 2026-08-13 (diap. 6–7, grabación y demostración)"
   - "FAUD-UNC (2025), p. 4"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -73,19 +74,22 @@ El sistema no da instrucciones para estos casos. Estos son los criterios que se 
 ### Ayudantías y adscripciones
 
 !!! danger "DECIDIR: ayudantías alumno y adscripciones"
-    - **Qué dice cada fuente.** Cada unidad académica usa estas figuras de manera distinta. En la FCE, la «adscripción estudiantil» equivale a una ayudantía y se carga como cargo docente (FCE-UNC, 2024). En los talleres sobre SIGEVA de 2026 se explicó que en la **FFyH** y en Ciencias Sociales las **adscripciones son de egresados y no generan antigüedad docente**.
+    - **Qué dice cada fuente.** Cada unidad académica usa estas figuras de manera distinta. En la FCE, la «adscripción estudiantil» equivale a una ayudantía y se carga como cargo docente (FCE-UNC, 2024). En los talleres sobre SIGEVA de 2026 se explicó que en **Filosofía y Humanidades** y en Ciencias Sociales las **adscripciones son de egresados y no generan antigüedad docente**.
     - **Qué muestra el sistema.** La lista de cargos docentes incluye «Ayudante alumno», pero no «adscripto/a». **Otros cargos** admite un cargo de texto libre.
-    - **Criterio propuesto para la FFyH**, a confirmar:
-        - **Ayudantía alumno** (rentada o ad honorem): Cargos › Docencia, con cargo «Ayudante alumno» y el tipo de cargo que corresponda.
-        - **Adscripción**: Cargos › **Otros cargos**, indicando la cátedra. Si todavía está en curso, la fecha de fin queda vacía.
+    - **Criterio propuesto**, a confirmar. Depende de cómo define la figura tu unidad académica:
+        - **Ayudantía alumno** (rentada o ad honorem), o una adscripción que en tu unidad equivale a una ayudantía (como la adscripción estudiantil de la FCE): Cargos › Docencia, con cargo «Ayudante alumno» y el tipo de cargo que corresponda.
+        - **Adscripción de egresados**, que no genera antigüedad docente (como en Filosofía y Humanidades y en Ciencias Sociales): Cargos › **Otros cargos**, indicando la cátedra. Si todavía está en curso, la fecha de fin queda vacía.
         - Si sos responsable de adscriptos, eso va además en [Formación de recursos humanos](antecedentes.md#formacion-de-recursos-humanos).
 
 ### Carrera docente
 
 La aprobación de la carrera docente **no tiene un formulario propio**: se entiende que es una evaluación periódica de tu actividad docente, que ya está cargada.
 
-!!! note "Pendiente de verificar"
-    Una diapositiva del taller del 13/8/2026 dice que la resolución se adjunta «como antecedente», pero no indica dónde. En los formularios de cargos no hay campo para adjuntar archivos. A confirmar con la SeICyT.
+!!! danger "DECIDIR: ¿dónde se deja constancia de la carrera docente aprobada?"
+    - **Qué dice cada fuente.** Una diapositiva del taller del 13/8/2026 dice que la resolución se adjunta «como antecedente», pero no indica dónde. La revisión del Consejo Asesor de Ciencia Abierta (noviembre de 2026) propone **Antecedentes › Evaluación**, en «Evaluación institucional» u «Otro tipo de evaluación».
+    - **Qué muestra el sistema.** Los formularios de cargos no tienen campo para adjuntar archivos ni para observaciones. Las tablas de **Evaluación** registran las evaluaciones que **hiciste** como evaluador o evaluadora, no las que recibiste.
+    - **Opciones.** (a) No cargarla aparte: queda implícita en el cargo. (b) Evaluación › Otro tipo de evaluación, aclarando que se trata de una evaluación recibida. (c) Mencionarla en el [CV adjunto](adjunto-impresion.md#cv-adjunto).
+    - **Qué hay que decidir.** Cuál recomienda este manual. Conviene consultarlo con la secretaría académica de tu unidad.
 
 ## Cargos I+D
 
@@ -109,4 +113,4 @@ Secretarías, direcciones (de escuela, departamento, centro o instituto), consej
 
 ## Otros cargos
 
-Son los cargos que no son docencia, I+D ni gestión. En la FFyH, por ejemplo, las **adscripciones** (ver arriba). El formulario pide fechas, institución, **cargo** (texto libre), dedicación horaria semanal y, opcionalmente, **categoría**.
+Son los cargos que no son docencia, I+D ni gestión. Por ejemplo, las **adscripciones de egresados** (ver arriba). El formulario pide fechas, institución, **cargo** (texto libre), dedicación horaria semanal y, opcionalmente, **categoría**.

@@ -5,6 +5,7 @@ fuente:
   - "Biblioteca de la Facultad de Odontología, UNC, Banco de datos: ingreso de producciones científicas"
   - "FCE-UNC, Barrera y Renny (2024)"
   - "Manual del Investigador, UBA (7.ª ed.), 3.10 a 3.13"
+  - "Revisión del Consejo Asesor de Ciencia Abierta, UNC: comentarios al borrador 0.3 (2026-11-23 a 2026-11-30)"
 verificado_contra: ambos
 fecha_verificacion: 2026-11-08
 estado: verificado
@@ -15,23 +16,23 @@ estado: verificado
 Una tabla para consultar rápido. Las rutas usan los nombres que muestra el sistema: **solapa del menú superior › pantalla de la barra negra › tabla** (ver [Cómo funcionan las pantallas](mecanica.md)). Cuando el criterio no está resuelto, la tabla remite al recuadro **DECIDIR** de la página correspondiente.
 
 !!! tip "La regla de oro"
-    Cada antecedente va en **un solo lugar**, según su naturaleza. Lo que sí podés cargar por separado son los **productos distintos** de una misma actividad. Por ejemplo, de un proyecto pueden salir el financiamiento, los artículos publicados y los tesistas que dirigiste: son tres registros distintos, no un duplicado.
+    Cada antecedente va en **un solo lugar**, según su naturaleza. Lo que sí podés cargar por separado son los **productos distintos** de una misma actividad. Por ejemplo, de un proyecto pueden derivarse el financiamiento, los artículos publicados y los tesistas que dirigiste: son tres registros distintos, no un duplicado.
 
 ## Publicaciones y trabajos
 
 | Si tenés… | Va en… |
 |---|---|
 | Artículo en revista, publicado o aceptado | Producciones y servicios › Publicaciones › Artículos publicados en revistas |
-| Artículo enviado y todavía no evaluado | **No se carga** hasta que lo acepten |
+| Artículo enviado y todavía no evaluado | **No se carga** hasta que lo acepten. Si lo difundiste como *preprint* en un repositorio, ver el recuadro DECIDIR en [Publicaciones](produccion-cientifica.md#preprints) |
 | Libro de tu autoría, edición o compilación | Publicaciones › Libros |
 | Capítulo, prólogo, introducción, entrada de diccionario | Publicaciones › Partes de libros |
-| Ponencia **publicada** (actas, libro o número de revista del evento) | Publicaciones › Trabajos en eventos C-T publicados (**no** como parte de libro ni como artículo) |
+| Ponencia **publicada** (actas, libro o número de revista del evento) | Publicaciones › Trabajos en eventos C-T publicados (**no** como parte de libro ni como artículo). Si solo está en la web del evento o en video, ver el recuadro DECIDIR en [Publicaciones](produccion-cientifica.md#que-cuenta-como-ponencia-publicada) |
 | Ponencia **no publicada** | Otros anteced. › Redes, gestión editorial y eventos › Trabajos en eventos C-T no publicados |
 | Tesis propia | Publicaciones › Tesis |
 | Reseña bibliográfica | Publicaciones › Demás producciones C-T publicadas, tipo «reseña bibliográfica» (**nunca** como artículo, aunque salga en una revista) |
 | Traducción publicada | Publicaciones › Demás producciones C-T publicadas, tipo «traducción» (como artículo o como libro o parte de libro, según dónde se publicó) |
 | Material didáctico propio (notas de cátedra, cuadernillos) | Publicaciones › Demás producciones C-T publicadas, tipo «material didáctico sistematizado». Las diapositivas de clase no van |
-| Publicación sin ISSN ni ISBN | Ver el recuadro DECIDIR en [Publicaciones](produccion-cientifica.md#si-la-publicacion-no-tiene-issn-ni-isbn) |
+| Publicación sin ISSN ni ISBN | Ver [Publicaciones](produccion-cientifica.md#si-la-publicacion-no-tiene-issn-ni-isbn). Nunca un número ficticio |
 | Nota de divulgación en un diario o portal | Antecedentes › Extensión › Comunicación pública de la ciencia y la tecnología |
 | Informe técnico para una institución externa (convenio, servicio) | Publicaciones › Informes técnicos |
 | Informe final de tu beca o de tu proyecto | **No se carga** aparte: se da por supuesto en la beca o el proyecto |
@@ -52,7 +53,7 @@ Una tabla para consultar rápido. Las rutas usan los nombres que muestra el sist
 | Carrera de investigador (CONICET u otra) | Cargos › Cargos I+D › Cargos en organismos científico-tecnológicos |
 | Categoría del Programa de Incentivos | Cargos › Cargos I+D › Categorización del programa de incentivos |
 | Otro cargo que no entra en los anteriores | Cargos › Otros cargos (el cargo se escribe como texto) |
-| Aprobación de carrera docente | No tiene formulario. Ver [Cargos](cargos.md#carrera-docente) |
+| Aprobación de carrera docente | No tiene formulario. Ver el recuadro DECIDIR en [Cargos](cargos.md#carrera-docente) |
 
 ## Formación
 
@@ -79,7 +80,8 @@ Una tabla para consultar rápido. Las rutas usan los nombres que muestra el sist
 | Beca (de investigación, doctoral, de estancia, de idioma) | Financiamiento CyT › Becas recibidas |
 | Beca de extensión | Ver el recuadro DECIDIR en [Antecedentes](antecedentes.md#becas-recibidas) |
 | Dirección de becarios, tesistas, investigadores, pasantes o personal técnico | Antecedentes › Formación de recursos humanos, en la tabla que corresponda (solo si vos sos responsable) |
-| Actividad de extensión | Antecedentes › Extensión, en una de sus cinco tablas (ver [Antecedentes](antecedentes.md#extension)). Si tuvo financiamiento, ver el recuadro DECIDIR ahí |
+| Actividad de extensión | Antecedentes › Extensión, en una de sus cinco tablas (ver [Antecedentes](antecedentes.md#extension)). Si tuvo un subsidio, el subsidio va además en Financiamiento CyT |
+| Proyecto o actividad de ciencia ciudadana | Ver el recuadro DECIDIR en [Antecedentes](antecedentes.md#ciencia-ciudadana) |
 | Jurado de tesis, de premios o de concursos docentes | Antecedentes › Evaluación › Evaluación de personal CyT y jurado de tesis y/o premios, con el tipo que corresponda |
 | Tribunal de una selección docente | Ver el recuadro DECIDIR en [Antecedentes](antecedentes.md#evaluacion) |
 | Evaluación de proyectos o programas | Evaluación › Evaluación de programas/proyectos de I+D y/o extensión |

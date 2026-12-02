@@ -77,6 +77,18 @@ Datos de contacto mencionados: soporte SIGEVA-UNC `consultas@sigeva.unc.edu.ar` 
 
 **Licencias:** FCE-2024 es CC BY-NC 4.0; los demás no declaran licencia. Como con los manuales base, se redacta texto propio y se cita la sección.
 
+## Documentos incorporados el 2026-12-02 (revisión del Consejo Asesor de Ciencia Abierta)
+Citados en los comentarios del Consejo al borrador 0.3. Abiertos y leídos el 2026-12-02 (texto extraído con `pdftotext`; no se versionan).
+
+| Fuente | URL | Estado |
+|---|---|---|
+| García, L. (OCA) y Spertino, G. (Biblioteca FAMAF), revisada por Nardi, A. (OCA). *Guía de carga básica. Repositorio Digital Universitario, UNC*, versión 2025-07. 79 pp. Basada en las Directrices SNRD 2015. Licencia: no declarada | https://rdu.unc.edu.ar/server/api/core/bitstreams/80ae44d5-50b6-4a76-97fd-f4dbaff1532c/content | Leído (secciones usadas): dc.subject (mayúscula solo en la primera palabra, nombres propios y siglas), anexo «Palabras claves/FORD», versión del resultado (el SNRD exige como mínimo la versión aceptada), relación SIGEVA → RDU |
+| CONICET. *Preguntas frecuentes*, Convocatoria de Informes CIC 2018. 7 pp. | https://convocatorias.conicet.gov.ar/wp-content/uploads/sites/3/Preguntas-Frecuentes-1.pdf | Leído completo. Es de SIGEVA-CONICET, no de SIGEVA-UNC: símbolos raros en los resúmenes, pegar desde un editor de texto plano |
+| Open Policy Finder (Jisc) | https://openpolicyfinder.jisc.ac.uk/ y https://openpolicyfinder.jisc.ac.uk/help/glossary | Leído: glosario («Accepted version» = postprint, AAM). Las páginas leídas no dicen explícitamente que suceda a Sherpa Romeo; lo sugiere el retiro de la API de Sherpa (abril de 2026) |
+| PDF alojado en FCPolit-UNR («Instructivo-Sigeva.pdf») | https://fcpolit.unr.edu.ar/wp-content/uploads/2022/11/Instructivo-Sigeva.pdf | Leído. **No es un instructivo de la UNR:** es la *Guía de usuarios del Banco de Datos* v4 del CONICET (licencia NC), ya fuente del manual. El nombre de autor «tal cual se visualiza en la porción superior derecha junto al logo de SIGEVA» sale de ahí |
+| Ley 26.899 (2013), art. 5 | — | Texto transcripto en los comentarios; coincide con el conocido. Plazo de seis meses para el depósito |
+| Secretaría de Asuntos Académicos, UNC: criterio sobre diplomaturas | — | **Sin referencia.** Citado textualmente en un comentario; falta el documento de origen |
+
 ## Copias locales
 Los tres PDF base están en `investigacion/fuentes-pdf/` (fuera de git por licencias sin resolver). Texto extraíble con `pdftotext`.
 
